@@ -1,0 +1,10 @@
+# One registered domain per line, lower case, no wildcards. Lines starting with # are comments.
+# Confirmed malicious / compromise-associated domains from Ghatpath DNS hunt (16-22 Nov 2026):
+cdn-mirror-sync.example
+bzd4oepvbncride.example
+vxecauqwrzert.example
+ijskfrgluefp.example
+cloudsync-backup.example
+ghatpaht-refunds.example
+quickfile-share.example
+invoice-viewer-pro.example
