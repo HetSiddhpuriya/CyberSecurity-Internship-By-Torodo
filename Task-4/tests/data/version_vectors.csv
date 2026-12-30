@@ -1,0 +1,64 @@
+ecosystem,a,b,expected,why
+jsreg,1.0.0,2.0.0,-1,major
+jsreg,1.10.0,1.9.4,1,"numbers, not text"
+jsreg,v1.9.4,1.9.4,0,leading v
+jsreg,2.1.0+build.77,2.1.0,0,build metadata ignored
+jsreg,2.1.0+build.77,2.1.1,-1,build metadata ignored
+jsreg,2.4.0-rc.2,2.4.0,-1,pre-release is lower
+jsreg,3.0.0-beta.10,3.0.0-beta.9,1,numeric identifiers
+jsreg,3.0.0-beta.2,3.0.0-beta.11,-1,numeric identifiers
+jsreg,1.0.0-alpha,1.0.0-alpha.1,-1,more parts is higher
+jsreg,1.0.0-alpha.1,1.0.0-alpha.beta,-1,number below text
+jsreg,1.0.0-alpha.beta,1.0.0-beta,-1,text order
+jsreg,1.0.0-beta,1.0.0-beta.2,-1,more parts is higher
+jsreg,1.0.0-rc.1,1.0.0,-1,pre-release is lower
+jsreg,3.0.0-rc.1,3.0.0-beta.10,1,text order
+jsreg,1.0.0-1,1.0.0-alpha,-1,number below text
+jsreg,2.0.0,2.0.0,0,equal
+jsreg,0.9.10,0.9.9,1,"numbers, not text"
+jsreg,5.0.0-rc.1+exp.5114f85,5.0.0-rc.1,0,build metadata ignored
+jsreg,10.0.0,9.9.9,1,"numbers, not text"
+jsreg,1.2.3-beta.10,1.2.3-beta.10.1,-1,more parts is higher
+pyreg,2.0,2.0.0,0,trailing zeros
+pyreg,1.10,1.9.1,1,"numbers, not text"
+pyreg,3.1rc1,3.1,-1,pre-release is lower
+pyreg,3.1-rc1,3.1rc1,0,separator
+pyreg,3.1.RC1,3.1rc1,0,case and separator
+pyreg,4.0.dev3,4.0a1,-1,dev before alpha
+pyreg,4.0a1,4.0b1,-1,a < b
+pyreg,4.0b1,4.0rc1,-1,b < rc
+pyreg,4.0rc1,4.0,-1,rc < final
+pyreg,4.0,4.0.post1,-1,post after final
+pyreg,1.4.post1,1.4.post2,-1,post numbers
+pyreg,1.4.post2,1.5,-1,next release
+pyreg,1.4.post1.dev2,1.4.post1,-1,dev of a post
+pyreg,1.4,1.4.post1.dev2,-1,dev of a post is still after final
+pyreg,1.0alpha2,1.0a2,0,alpha = a
+pyreg,1.0c1,1.0rc1,0,c = rc
+pyreg,1!0.5,2.0,1,epoch wins
+pyreg,2.0.0.0,2,0,trailing zeros
+pyreg,0.12.3,0.12.10,-1,"numbers, not text"
+pyreg,1.0.dev1,1.0a1.dev1,-1,dev of final before dev of alpha
+pyreg,1.0b2.post1,1.0b2,1,post of a pre-release
+osdeb,1:2.4.1-3,2.6.0-1,1,epoch wins
+osdeb,2.6.0~rc1-1,2.6.0-1,-1,tilde sorts first
+osdeb,1.9-3,1.10-1,-1,"numbers, not text"
+osdeb,1.2.13-2,1.2.13-2+deb12u1,-1,longer revision
+osdeb,1.2.13-2+deb12u1,1.2.13-2+deb12u2,-1,revision numbers
+osdeb,1.2.13-2+deb12u3,1.2.13-3,-1,revision numbers
+osdeb,1:8.4p1-5,1:8.4p1-6,-1,revision
+osdeb,1:8.4p1-6,1:9.2p1-2,-1,upstream
+osdeb,1:8.0p1-1,8.9p1-1,1,epoch wins
+osdeb,2.31-13+deb11u5,2.31-13+deb11u7,-1,revision numbers
+osdeb,2.31-13+deb11u7,2.36-9,-1,upstream
+osdeb,1.0~~,1.0~,-1,double tilde
+osdeb,1.0~,1.0,-1,tilde before end
+osdeb,1.0,1.0a,-1,end before letters
+osdeb,1.0a,1.0+,-1,letters before symbols
+osdeb,1.0-1,1.0-1,0,equal
+osdeb,0:1.0-1,1.0-1,0,missing epoch is 0
+osdeb,1.0,1.0-0,0,missing revision is 0
+osdeb,2.10-1,2.9-1,1,"numbers, not text"
+osdeb,1.2.3-1ubuntu1,1.2.3-1,1,longer revision
+osdeb,1.2.3-10,1.2.3-9,1,"numbers, not text"
+osdeb,1:0.1-1,0:9.9-1,1,epoch wins

@@ -1,0 +1,30 @@
+# Copy this file to .github/workflows/ci.yml in your repository.
+# It runs on every push and pull request, using GitHub's free runners for public repositories.
+name: triage
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  test-and-check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Unit tests
+        run: python -m unittest discover -s tests -v
+
+      - name: Run the pipeline
+        run: python triage.py --kit . --out out
+
+      - name: Shape and consistency checks
+        run: python tools/check_outputs.py --out out --kit .
+
+      - name: Committed outputs are up to date
+        # fails if the files in out/ that you committed differ from what the code produces now
+        run: git diff --exit-code -- out/

@@ -1,0 +1,5 @@
+ticket_id,app,component,advisory_id,reason
+VUL-1007,booking-web,jin-queue,OPA-2026-0112,advisory_withdrawn
+VUL-1008,booking-web,nim-img,OPA-2026-0114,vex_not_affected
+VUL-1009,booking-api,sab-json,OPA-2026-0209,no_longer_present
+VUL-1010,ops-dashboard,pex-chart,OPA-2026-0120,no_longer_present
